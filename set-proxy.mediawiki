@@ -1,24 +1,13 @@
-asdjabsjdj
-***
+Ngrok exposes local servers behind NATs and firewalls to the public internet over secure tunnels.
+
+ngrok is a reverse proxy that creates a secure tunnel from a public endpoint to a locally running web service. ngrok captures and analyzes all traffic over the tunnel for later inspection and replay.
 
 
-  sudo nano /etc/apt/apt.conf.d/proxy.conf
+==Referensi==
+
+* https://ngrok.com/
 
 
+==Pranala Menarik==
 
-
-
-
-***
-asjdhuasd
-
-***
-
- Acquire {
-  HTTP::proxy "http://127.0.0.1:8080";
-  HTTPS::proxy "http://127.0.0.1:8080";
- }
-
-***
-
- 
+* [[ngrok: ubuntu]]
