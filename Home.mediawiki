@@ -1,0 +1,8 @@
+Welcome to the kalilinux wiki!
+
+   sudo touch /etc/apt/apt.conf.d/proxy.conf
+
+TES
+ 
+
+
