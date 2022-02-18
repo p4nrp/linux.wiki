@@ -1,5 +1,0 @@
-TES
-
-  apt.conf
-
-TES
