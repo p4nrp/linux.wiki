@@ -11,7 +11,7 @@ Sebuah [[proxy server]] dapat ditempatkan pada komputer pengguna lokal atau di b
 
 ==Pranala Menarik==
 
-* [[Script NAT Proxy]]
+* [[Set Proxy manual]]
 * [[Konsep Proxy]]
 * [[Instalasi Proxy Server di Belakang Modem]]
 * [[Meredirect Port & Transparant Proxy]]
