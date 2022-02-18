@@ -5,8 +5,8 @@ Buat file baru proxy.conf.
 ADD
 
  Acquire {
-  HTTP::proxy "http://127.0.0.1:8080";
-  HTTPS::proxy "http://127.0.0.1:8080";
+  HTTP::proxy "http://192.168.43.1:7071/";
+  HTTPS::proxy "http://192.168.43.1:7071/";
  }
 
 
