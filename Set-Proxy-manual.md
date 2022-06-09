@@ -10,4 +10,17 @@ ADD
  }
 
 
+ATAU 
+
+   sudo gedit /etc/apt/apt.conf
+
+ADD 
+
+ Acquire::http::proxy "http://10.4.2.1:8089/";
+ Acquire::https::proxy "https://10.4.2.1:8089/";
+
+
+
+
+
 
